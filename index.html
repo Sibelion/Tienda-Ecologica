@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="es">
+
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>EcoVerde - Tienda Ecológica</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+
+    <body>
+        
+        <header>
+            <nav>
+                <h1>EcoVerde</h1>
+                <ul>
+                    <li><a href="#">Inicio</a></li>
+                    <li><a href="#categorias">Categorias</a></li>
+                    <li><a href="#novedades">Novedades y Ofertas</a></li>
+                    <li><a href="#sobre-nosotros">Sobre nosotros</a></li>
+                    <li><a href="#contacto">Contacto</a></li>
+                    <li><a href="#">Carrito 🛒 <span id="contador">0</span></a></li>
+                </ul>
+            </nav>
+        </header>
+
+        <div class="slider-container">
+            <div class="slider">
+                <div class="slide"><img src="img/imagen1.jpg" alt="Foto 1"></div>
+                <div class="slide"><img src="img/imagen2.jpg" alt="Foto 2"></div>
+                <div class="slide"><img src="img/imagen3.jpg" alt="Foto 3"></div>
+            </div>
+
+            <button class="prev" onclick="changeSlide(-1)">&#10094;</button>
+            <button class="next" onclick="changeSlide(1)">&#10095;</button>
+        </div>
+
+        <section id="categorias">
+            <h2>Categorías</h2>
+            <div class="contenedor-categorias">
+                <div class="categoria">
+                    <a href="alimentacion.html">
+                        <img src="img/alimentacion.jpg" alt="alimentacion">
+                        <span>Alimentación</span>
+                    </a>
+                </div>
+                        
+                <div class="categoria">
+                    <a href="cosmetica.html">
+                        <img src="img/cosmetica.jpg" alt="cosmetica">
+                        <span>Cosmética</span>
+                    </a>
+                </div>
+                        
+                <div class="categoria">
+                    <a href="suplementacion.html">
+                        <img src="img/suplementacion.jpg" alt="suplementacion">
+                        <span>Suplementación</span>
+                    </a>
+                </div>
+                        
+                <div class="categoria">
+                    <a href="higiene.html">
+                        <img src="img/higiene.jpg" alt="higiene">
+                        <span>Higiene</span>
+                    </a>
+                </div>
+                        
+                <div class="categoria">
+                    <a href="huerto.html">
+                        <img src="img/huerto.jpg" alt="huerto">
+                        <span>Limpieza</span>
+                    </a>
+                </div>
+                        
+            </div>
+        </section>
+
+        <section id="novedades">
+            <h2>Novedades y Ofertas</h2>
+            <div class="contenedor-productos">
+                <div class="producto">
+                    <h3>Higienizante para manos</h3>
+                    <p class="precio-original">15€</p>
+                    <p class="precio-oferta">8.99€</p>
+                    <button>Añadir al carrito</button>
+                </div>
+                <div class="producto">
+                    <h3>Champú de avena</h3>
+                    <p class="precio-original">12€</p>
+                    <p class="precio-oferta">7.99€</p>
+                    <button>Añadir al carrito</button>
+                </div>
+            </div>
+        </section>
+
+        <section id="sobre-nosotros">
+            <h2>¿De dónde venimos?</h2>
+            <details>
+                <summary>Nuestra historia</summary>
+                <p>EcoVerde nació en 2010...</p>
+            </details>
+            
+            <details>
+                <summary>Nuestra objetivo</summary>
+                <p>Hacer accesibles los productos ecologicos</p>
+            </details>
+
+            <details>
+                <summary>Nuestros valores</summary>
+                <p>Sostenibilidad, transparencia y calidad...</p>
+            </details>
+        </section>
+        
+        <section id="contacto">
+            <h2>Contacto</h2>
+            <form action="mailto:EcoVerde@gmail.com" method="get">
+                <input type="text" name="subject" placeholder="Asunto">
+                <textarea name="body" placeholder="Escribe tu mensaje..."></textarea>
+                <button type="submit">Enviar correo</button>
+            </form>
+        </section>
+
+        <footer>
+            <p>EcoVerde</p>
+            <p>C/San Juan, 15050</p>
+            <p>902202122</p>
+            <p>EcoVerde@gmail.com</p>
+        </footer>
+        
+        <script src="script.js"></script>
+    </body>
+</html>
