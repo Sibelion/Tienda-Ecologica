@@ -6,6 +6,7 @@
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
         <title>EcoVerde - Tienda Ecológica</title>
         <link rel="stylesheet" href="style.css">
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
     </head>
 
     <body>
@@ -25,6 +26,11 @@
         </header>
 
         <div class="slider-container">
+             <div class="banner-texto">
+                <h2>Productos naturales para una vida mejor</h2>
+                <p>Envío gratis en pedidos mayores de 30€</p>
+                <a href="#categorias">Ver categorías</a>
+            </div>
             <div class="slider">
                 <div class="slide"><img src="img/imagen1.jpg" alt="Foto 1"></div>
                 <div class="slide"><img src="img/imagen2.jpg" alt="Foto 2"></div>
@@ -33,6 +39,29 @@
 
             <button class="prev" onclick="changeSlide(-1)">&#10094;</button>
             <button class="next" onclick="changeSlide(1)">&#10095;</button>
+        </div>
+
+        <div class="estadisticas">
+            <div class="estadistica">
+                <span class="icono"><i class="fa-solid fa-recycle"></i></span>
+                <h3>+500</h3>
+                <p>Productos ecológicos</p>
+            </div>
+            <div class="estadistica">
+                <span class="icono"><i class="fa-solid fa-star"></i></span>
+                <h3>+1000</h3>
+                <p>Clientes satisfechos</p>
+            </div>
+            <div class="estadistica">
+                <span class="icono"><i class="fa-solid fa-droplet"></i></span>
+                <h3>100%</h3>
+                <p>Natural y sostenible</p>
+            </div>
+            <div class="estadistica">
+                <span class="icono"><i class="fa-solid fa-box"></i></span>
+                <h3>+30€</h3>
+                <p>Envío gratis</p>
+            </div>
         </div>
 
         <section id="categorias">
@@ -122,10 +151,27 @@
         </section>
 
         <footer>
-            <p>EcoVerde</p>
-            <p>C/San Juan, 15050</p>
-            <p>902202122</p>
-            <p>EcoVerde@gmail.com</p>
+            <div class="footer-contenido">
+                <div class="footer-columna">
+                    <h4>EcoVerde</h4>
+                    <p>Productos naturales para una vida mejor desde 2010.</p>
+                </div>
+                <div class="footer-columna">
+                    <h4>Navegación</h4>
+                    <ul>
+                        <li><a href="#categorias">Categorías</a></li>
+                        <li><a href="#novedades">Novedades</a></li>
+                        <li><a href="#sobre-nosotros">Sobre nosotros</a></li>
+                    </ul>
+                </div>
+                <div class="footer-columna">
+                    <h4>Contacto</h4>
+                    <p><a href="tel:+34902202122">902202122</a></p>
+                    <p><a href="mailto:EcoVerde@gmail.com">EcoVerde@gmail.com</a></p>
+                    <p><a href="https://maps.google.com/?q=C/San+Juan+15050" target="_blank">C/San Juan, 15050</a></p>
+                </div>
+            </div>
+            <p class="footer-copy">© 2024 EcoVerde - Todos los derechos reservados</p>
         </footer>
         
         <script src="script.js"></script>

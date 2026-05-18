@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="es">
+
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>EcoVerde - Tienda Ecológica</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+
+    <body>
+        
+        <header>
+            <nav>
+                EcoVerde
+                <ul>
+                    <li><a href="#">Inicio</a></li>
+                    <li><a href="#">Categorias</a></li>
+                    <li><a href="#">Novedades y Ofertas</a></li>
+                    <li><a href="#">Sobre nosotros</a></li>
+                    <li><a href="#">Contacto</a></li>
+                    <li><a href="#">Carrito 🛒 <span id="contador">0</span></a></li>
+                </ul>
+            </nav>
+        </header>
+
+        <div class="contenedor-pagina">
+
+            <aside class="sidebar">
+                <h3>Categorías</h3>
+                <ul>
+                    <li>
+                        <img src="img/aceite-mini.jpg" alt="Aceites">
+                        <a href="#" data-filtro="aceites">Aceite</a>
+                    </li>
+                    <li>
+                        <img src="img/aperitivos-mini.jpg" alt="Aperitivos">
+                        <a href="#" data-filtro="aperitivos">Aperitivos y Snacks</a>
+                    </li>
+                    <li>
+                        <img src="img/bebidas-mini.jpg" alt="Bebidas">
+                        <a href="#" data-filtro="bebidas">Bebidas</a>
+                    </li>
+                    <li>
+                        <img src="img/cafe-mini.jpg" alt="Cafe">
+                        <a href="#" data-filtro="cafe">Café e infusiones</a>
+                    </li>
+                    <li>
+                        <img src="img/carne-mini.jpg" alt="Carnes">
+                        <a href="#" data-filtro="carne">Carne y pescado ecólogicos</a>
+                    </li>
+                    <li>
+                        <img src="img/cereales-mini.jpg" alt="Cereales">
+                        <a href="#" data-filtro="cereales">Cereales</a>
+                    </li>
+                    <li>
+                        <img src="img/conservas-mini.jpg" alt="Conservas">
+                        <a href="#" data-filtro="conservas">Conservas</a>
+                    </li>
+                    <li>
+                        <img src="img/frutas-mini.jpg" alt="Frutas">
+                        <a href="#" data-filtro="frutas">Frutas y Verduras</a>
+                    </li>
+                    <li>
+                        <img src="img/lacteos-mini.jpg" alt="Lacteos">
+                        <a href="#" data-filtro="lacteos">Lácteos y huevos</a>
+                    </li>
+                    <li>
+                        <img src="img/pan-mini.jpg" alt="Pan">
+                        <a href="#" data-filtro="pan">Pan</a>
+                    </li>
+                </ul>
+            </aside>
+
+            <main class="contenido">
+                <h2>Productos de Alimentación</h2>
+                <div class="contenedor-productos">
+                    <div class="producto" data-categoria="aceites"> 
+                        <img src="img/aceite.jpg" alt="Aceite de oliva virgen">
+                        <h3>Aceite de oliva virgen</h3>
+                        <p>45.99€</p>
+                        <button>Añadir al carrito</button>
+                    </div>
+                    <div class="producto" data-categoria="cereales">
+                        <h3>Avena ecológica</h3>
+                        <p>3.99€</p>
+                        <button>Añadir al carrito</button>
+                    </div>
+                    <div class="producto" data-categoria="bebidas">
+                        <h3>Zumo de naranja</h3>
+                        <p>2.99€</p>
+                        <button>Añadir al carrito</button>
+                    </div>
+                </div>
+            </main>
+        </div>
+
+        <script src="cosmetica.js"></script>
+
+
+
+    </body>
+</html>

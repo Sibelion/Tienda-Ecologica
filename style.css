@@ -46,6 +46,34 @@ nav ul li a {
   padding: 80px 20px;
 }
 
+.banner-texto {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  text-align: center;
+  color: white;
+  z-index: 1;
+  background-color: rgba(0,0,0,0.4);
+  padding: 30px 50px;
+  border-radius: 10px;
+}
+
+.banner-texto h2 {
+  font-size: 36px;
+  margin-bottom: 10px;
+}
+
+.banner-texto a {
+  background-color: #2d6a4f;
+  color: white;
+  padding: 12px 30px;
+  text-decoration: none;
+  border-radius: 25px;
+  margin-top: 15px;
+  display: inline-block;
+}
+
 #banner h2 {
   font-size: 36px;
   color: #1b4332;
@@ -82,7 +110,7 @@ nav ul li a {
 
 .slide img {
     width: 100%;
-    height: 750px;
+    height: 550px;
     object-fit: cover;
     display: block;
 }
@@ -99,6 +127,13 @@ nav ul li a {
 }
 .prev { left: 0; }
 .next { right: 0; }
+
+.icono {
+  font-size: 48px;
+  display: block;
+  margin-bottom: 10px;
+  color: #95d5b2;
+}
 
 section {
   padding: 60px 30px;
@@ -203,13 +238,59 @@ section h2 {
 
 footer {
   background-color: #1b4332;
-  color: white;
-  text-align: center;
-  padding: 30px;
+  color: rgb(16, 77, 41);
 }
 
-footer p {
+.footer-contenido {
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+  gap: 30px;
+  padding: 40px 30px;
+}
+
+.footer-columna h4 {
+  font-size: 18px;
+  margin-bottom: 15px;
+  color: #95d5b2;
+}
+
+.footer-columna p {
+  color: white;
+  opacity: 0.85;
+}
+
+.footer-columna ul {
+  list-style: none;
+}
+
+.footer-columna ul li {
   margin-bottom: 8px;
+}
+
+.footer-columna ul li a {
+  color: white;
+  text-decoration: none;
+  opacity: 0.85;
+}
+
+.footer-copy {
+  text-align: center;
+  padding: 15px;
+  border-top: 1px solid rgba(255,255,255,0.2);
+  font-size: 13px;
+  opacity: 0.7;
+}
+
+.footer-columna a {
+  color: white;
+  text-decoration: none;
+  opacity: 0.85;
+}
+
+.footer-columna a:hover {
+  opacity: 1;
+  text-decoration: underline;
 }
 
 .contenedor-pagina {
@@ -320,4 +401,29 @@ details p {
   border-radius: 20px;
   font-size: 16px;
   cursor: pointer;
+}
+
+.estadisticas {
+  display: flex;
+  justify-content: center;
+  gap: 100px;
+  padding: 40px 30px;
+  background-color: #1b4332;
+  color: white;
+  flex-wrap: wrap;
+}
+
+.estadistica {
+  text-align: center;
+}
+
+.estadistica h3 {
+  font-size: 32px;
+  color: #95d5b2;
+  margin-bottom: 5px;
+}
+
+.estadistica p {
+  font-size: 14px;
+  opacity: 0.85;
 }
